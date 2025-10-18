@@ -30,7 +30,7 @@ const donuts = []
 const fontLoader = new FontLoader()
 
 fontLoader.load(
-    '/fonts/helvetiker_regular.typeface.json',
+    'https://raw.githubusercontent.com/ClideHiraji/Jagape-ITE18-Act1.11/refs/heads/main/node_modules/three/examples/fonts/helvetiker_regular.typeface.json',
     (font) =>
     {
         // Material
